@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="430" viewBox="0 0 1440 430">
+  <title>GameScore MCP | From stage to soundtrack</title>
+  <defs>
+    <linearGradient id="sky" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#100c25"/><stop offset=".54" stop-color="#29174c"/><stop offset="1" stop-color="#712455"/></linearGradient>
+    <linearGradient id="disc" x1="0" x2=".1" y1="0" y2="1"><stop stop-color="#ffdb77"/><stop offset=".6" stop-color="#ff645b"/><stop offset="1" stop-color="#e62681"/></linearGradient>
+    <pattern id="lines" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M0 0H30V30" fill="none" stroke="#ddbcff" opacity=".12"/></pattern>
+    <g id="skyline"><path fill="#16132e" d="M645 288H685V268H692V232H725V256H750V203H772V266H787V178H796V145H809V176H834V243H855V214H881V269H898V184H912V100H927V178H943V242H972V215H994V192H1010V167H1024V223H1037V279H1060V245H1090V191H1101V113H1120V193H1134V260H1144V140H1170V167H1181V219H1196V139H1208V107H1226V201H1243V230H1260V160H1274V127H1289V203H1313V189H1323V153H1334V180H1345V253H1369V119H1404V232H1440V288Z"/><path fill="none" stroke="#ff9059" stroke-width="4" d="M753 220v36m50-92v35m114-90v87m93-15v23m99-83v57m45-23v39m53-40v32m70-38v34m96-53v48"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1440V430H0Z"/>
+  <circle fill="url(#disc)" cx="1080" cy="209" r="162"/>
+  <path fill="url(#lines)" d="M0 0H1440V430H0Z"/>
+  <use href="#skyline"/><use href="#skyline" transform="translate(0 576) scale(1 -1)" opacity=".56"/>
+  <path stroke="#ffac5f" stroke-width="2" d="M648 288H1440"/>
+  <path stroke="#fc7fc1" stroke-width="4" d="M732 320H1011M788 332H976M1060 315H1344M951 363H1215M867 378H1110M1207 346H1440M1280 389H1412" opacity=".4"/>
+  <path stroke="#88e6ff" fill="none" stroke-linecap="round" stroke-width="5" d="M652 264H711l12-20 13 36 11-20 13 5 10-33 7 50 11-19 25 1 15-66 10 112 11-50 10-17 10 20 23 1 11-41 9 70 14-29 30-1 6-15 7 41 8-25 10-56 9 99 11-50 13 7 14-26 10 41 18-15 15-60 14 96 9-36 14-4 11 11 15-7 8-35 14 56 15-21 14-11 13-56 9 105 18-38H1440"/>
+  <g font-family="Verdana,Arial,sans-serif" fill="#fff6ee"><text x="66" y="96" font-size="23" letter-spacing="7" fill="#ffb56b">ARCADE AUDIO  /  01</text><text x="60" y="223" font-size="101" font-weight="900" letter-spacing="-6">GameScore</text><text x="69" y="289" font-size="33">From stage to soundtrack</text></g>
+  <text x="70" y="371" fill="#88e6ff" font-family="monospace" font-weight="bold" font-size="23" letter-spacing="3">MCP  +  ACE-STEP  /  LOCAL</text>
+</svg>

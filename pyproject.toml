@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-score-mcp"
+version = "0.1.0"
+description = "Local scene-to-soundtrack tools for ACE-Step 1.5, with MCP over stdio"
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = ["mcp==1.29.0", "httpx==0.28.1", "pydantic>=2.11,<3", "numpy>=1.26,<3", "soundfile==0.13.1"]
+
+[project.scripts]
+gamescore = "gamescore.app:main"
+
+[tool.setuptools]
+packages = ["gamescore"]
+
+[project.optional-dependencies]
+weights = ["huggingface-hub>=0.34,<2"]
+
+[tool.setuptools.package-data]
+gamescore = ["weights.json"]

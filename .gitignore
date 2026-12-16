@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+build/
+dist/
+.env
+.gamescore/
+*.wav
+*.mp3
+checkpoints/
+*.safetensors
+*.pt
