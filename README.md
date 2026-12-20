@@ -1,4 +1,4 @@
-![GameScore MCP — from stage to soundtrack](docs/hero.svg)
+![GameScore MCP — from stage to soundtrack](assets/project-house-creative-hero.webp)
 
 # GameScore MCP
 
