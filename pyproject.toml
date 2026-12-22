@@ -17,7 +17,7 @@ gamescore = "gamescore.app:main"
 packages = ["gamescore"]
 
 [project.optional-dependencies]
-weights = ["huggingface-hub>=0.34,<2"]
+weights = ["huggingface-hub>=0.34,<3"]
 
 [tool.setuptools.package-data]
 gamescore = ["weights.json"]
